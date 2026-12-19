@@ -51,10 +51,10 @@
 
 ---
 
-## 🏗️ 技术栈（按需修改）
+## 🏗️ 技术栈
 
-* **前端 / 小程序**：`Vue 3` / `React` / `UniApp`（待补充）
-* **后端服务**：`Python (FastAPI)` / `Spring Boot` / `Node.js`（待补充）
+* **前端 / 小程序**：`Vue 3` / `React` / `UniApp`
+* **后端服务**：`Python (FastAPI)` / `Spring Boot` / `Node.js`
 * **AI & 检索**：`LLM Agent` + `Embedding 向量检索 (pgvector / Milvus)`
 * **数据库与缓存**：`PostgreSQL` / `MySQL` + `Redis`
 
