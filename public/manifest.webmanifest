@@ -1,0 +1,52 @@
+{
+  "id": "/",
+  "name": "科小包 USTC · AI 校园事务管理",
+  "short_name": "科小包",
+  "description": "为中国科学技术大学打造的移动端优先 AI 校园事务管理 PWA：带图发布求购与闲置、双向智能撮合、AI 面交协调、感兴趣日程与个性化推荐，电脑端自动展开为事务工作台。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#F2F5FA",
+  "theme_color": "#003C8F",
+  "categories": ["shopping", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "带图发布求购",
+      "short_name": "发布求购",
+      "description": "用一句话和参考照片描述想求购的好物，让 Agent 自动匹配供给",
+      "url": "/?action=publish-demand",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "我的面交日程",
+      "short_name": "面交日程",
+      "description": "查看面交邀请、确认时间与面交凭证",
+      "url": "/?action=schedule",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

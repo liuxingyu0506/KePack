@@ -1,0 +1,16 @@
+{
+  "name": "kexiaobao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "科小包 USTC · 为中国科学技术大学打造的移动端优先 AI 校园事务管理 PWA，支持带图求购与闲置、双向撮合、AI 面交协调，并适配电脑端事务工作台",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/api.test.js",
+    "reset-db": "node scripts/reset-db.js"
+  }
+}
